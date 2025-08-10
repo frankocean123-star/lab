@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Unique Project</title>
+</head>
+<body>
+  <main>
+    <h1>Welcome to My Project</h1>
+    
+    <h2>About This Site</h2>
+    <p>This is a sample paragraph introducing the content.</p>
+
+    <h2>My Favorite Animals</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Labrador_Retriever_portrait.jpg" alt="A happy golden retriever" width="300" />
+    
+    <h3>Animal List</h3>
+    <ul>
+      <li>Dog</li>
+      <li>Cat</li>
+      <li>Rabbit</li>
+    </ul>
+  </main>
+</body>
+</html>
